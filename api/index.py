@@ -7,8 +7,8 @@ import base64
 
 class GameInfo:
     def __init__(self):
-        self.TitleId: str = "12C03A" # Playfab Title Id
-        self.SecretKey: str = "N4DS3TMTZZXGJ8MHR968OORTHKCJH5DG5OCJE5CHAP8BNMS8IE" # Playfab Secret Key
+        self.TitleId: str = "180A31" # Playfab Title Id
+        self.SecretKey: str = "HMGDEJ914PD5EA4XZWHU39WSTRDGFBJOMAWYYDC9E45XZG57IR" # Playfab Secret Key
         self.ApiKey: str = "OC|1228070357046005|d03f6b15ba07f6cb6aec11aa1e0d6bbf" # App Api Key
 
     def get_auth_headers(self):
