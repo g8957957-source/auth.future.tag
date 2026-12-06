@@ -30,7 +30,7 @@ def ReturnFunctionJson(data, funcname, funcparam={}):
             "FunctionName": funcname,
             "FunctionParameter": funcparam
         },
-        headers=settings.GetAuthHeaders())
+        headers=settings.get_auth_headers())
 
     if req.status_code == 200:
         return jsonify(
